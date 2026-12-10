@@ -1,0 +1,17 @@
+# Clinical data, labels, splits and model outputs are never committed.
+Datos/
+docs/
+private/*
+!private/README.md
+systems/splits/*.csv
+systems/final_eval/*.csv
+systems/final_eval/results/
+systems/*/predictions*/
+systems/*/raw/
+systems/*/logs/
+systems/*/models/
+systems/B2_llm_direct/prompts/fewshot_steps_es.json
+*.jsonl
+*.csv
+__pycache__/
+.venv*/
