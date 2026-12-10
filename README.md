@@ -93,7 +93,7 @@ bash systems/final_eval/score.sh                                     # score the
 
 ## Licence
 
-[To be added.]
+The code and prompts are released under the MIT Licence (see `LICENSE`). The licence does not cover the clinical data, which are not part of this repository.
 
 ## Citation
 
